@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.50.1",
-    "axios": "^1.7.2",
+    "axios": "^1.15.0",
     "lodash.debounce": "^4.0.8",
     "next": "14.2.4",
     "react": "^18",
